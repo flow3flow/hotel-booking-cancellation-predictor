@@ -236,18 +236,6 @@ Six machine learning algorithms were trained and compared:
 
 ---
 
-## 📚 Documentation
-
-**Full Technical Presentation:**  
-📄 [View Complete PDF](docs/presentation.pdf)
-
-**Includes:**
-- Detailed methodology
-- Complete statistical analysis
-- Technical implementation details
-- Extended results and visualizations
-
----
 
 ## 📜 License & Usage
 
@@ -260,7 +248,7 @@ Six machine learning algorithms were trained and compared:
 
 ## 🎓 Academic Context
 
-**Program**: CF2M / Digital City - Formation Développeur IA  
+**Program**: Digital City - Formation Développeur IA  
 **Project Type**: Final Academic Project  
 **Completion Date**: 2024-2025  
 **Focus**: Machine Learning, Data Analysis, Full-Stack Development
